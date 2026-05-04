@@ -1,0 +1,76 @@
+Licencia Apache
+Versión 2.0, Enero 2004
+http://www.apache.org/licenses/
+
+TÉRMINOS Y CONDICIONES PARA USO, REPRODUCCIÓN Y DISTRIBUCIÓN
+
+1. Definiciones.
+   "Licencia" significa los términos y condiciones para uso, reproducción
+   y distribución definidos en las Secciones 1 a 9 de este documento.
+   "Licenciante" significa el propietario de los derechos de autor o la entidad
+   autorizada por el propietario que otorga la Licencia.
+   "Entidad Legal" significa la unión de la entidad actuante y todas las demás
+   entidades que controlan, son controladas por, o están bajo control común con esa entidad.
+   "Usted" significa un individuo o Entidad Legal que ejerce permisos otorgados por esta Licencia.
+   "Forma Fuente" significa la forma preferida para realizar modificaciones,
+   incluyendo código fuente, documentación y archivos de configuración.
+   "Forma Objeto" significa cualquier forma resultante de transformación mecánica
+   o traducción de una Forma Fuente, incluyendo código compilado, documentación generada
+   y conversiones a otros tipos de medios.
+
+2. Concesión de Licencia de Derechos de Autor.
+   Sujeto a los términos y condiciones de esta Licencia, cada Contribuyente otorga
+   una licencia perpetua, mundial, no exclusiva, libre de regalías e irrevocable
+   para reproducir, preparar trabajos derivados, mostrar públicamente, ejecutar públicamente,
+   sublicenciar y distribuir el Trabajo y sus derivados en Forma Fuente u Objeto.
+
+3. Concesión de Licencia de Patentes.
+   Sujeto a los términos y condiciones de esta Licencia, cada Contribuyente otorga
+   una licencia perpetua, mundial, no exclusiva, libre de regalías e irrevocable
+   para fabricar, usar, vender, importar y transferir el Trabajo.
+
+4. Redistribución.
+   Usted puede reproducir y distribuir copias del Trabajo o sus derivados en cualquier medio,
+   con o sin modificaciones, siempre que cumpla con las siguientes condiciones:
+   (a) Debe proporcionar a los destinatarios una copia de esta Licencia.
+   (b) Debe incluir avisos claros de los cambios realizados en los archivos modificados.
+   (c) Debe conservar todos los avisos de derechos de autor, patentes y atribución.
+   (d) Si el Trabajo incluye un archivo "NOTICE", debe incluir una copia legible de los avisos.
+
+5. Envío de Contribuciones.
+   A menos que se indique lo contrario, cualquier contribución enviada para inclusión
+   en el Trabajo se considera bajo los términos de esta Licencia.
+
+6. Marcas Registradas.
+   Esta Licencia no otorga permiso para usar nombres comerciales, marcas registradas
+   o nombres de productos del Licenciante.
+
+7. Exclusión de Garantía.
+   A menos que lo requiera la ley aplicable o se acuerde por escrito, el Trabajo
+   se proporciona "TAL CUAL", SIN GARANTÍAS NI CONDICIONES DE NINGÚN TIPO.
+
+8. Limitación de Responsabilidad.
+   En ningún caso y bajo ninguna teoría legal, ningún Contribuyente será responsable
+   por daños, incluyendo daños directos, indirectos, especiales, incidentales o consecuentes.
+
+9. Aceptación de Responsabilidad Adicional.
+   Al redistribuir el Trabajo, puede ofrecer aceptación de soporte, garantía o responsabilidad,
+   pero esto es opcional y bajo su propio riesgo.
+
+FIN DE LOS TÉRMINOS Y CONDICIONES
+
+APÉNDICE: Cómo aplicar la Licencia Apache a su trabajo.
+
+   Copyright 2026 William
+
+   Licenciado bajo la Licencia Apache, Versión 2.0 (la "Licencia");
+   no puede usar este archivo excepto en cumplimiento con la Licencia.
+   Puede obtener una copia de la Licencia en:
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   A menos que lo requiera la ley aplicable o se acuerde por escrito,
+   el software distribuido bajo la Licencia se distribuye "TAL CUAL",
+   SIN GARANTÍAS NI CONDICIONES DE NINGÚN TIPO, ni expresas ni implícitas.
+   Consulte la Licencia para el lenguaje específico que rige permisos
+   y limitaciones bajo la Licencia.
